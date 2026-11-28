@@ -25,7 +25,8 @@ window.EUNSE_MEDIA = [
 큰 영상은 파일을 나누거나 용량을 줄여야 호스팅 서비스에 업로드할 수 있습니다.
 갤러리 개수 제한과 GitHub의 파일/저장소 용량 제한은 별개입니다.
 이전 버전의 gallery.json도 호환됩니다. 단, gallery-data.js에 항목이 있으면 그 목록을 우선합니다.
-배포 파일에는 실제 은세 사진·영상이나 테스트용 미디어를 넣지 않았습니다.
+은세의 사진 3장이 등록되어 있습니다. 추가 항목은 gallery-data.js에서 관리합니다.
+현재 사진 3장(eunse-01.jpeg, eunse-02.jpeg, eunse-03.jpeg)은 저장소 최상위에 있습니다.
 
 3. 휴대폰 캘린더
 일시를 누르면 eunse-birthday.ics를 엽니다.

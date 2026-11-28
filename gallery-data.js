@@ -1,6 +1,18 @@
-/* Add image/video objects here. The strip always shows 3 items; there is no item-count limit.
-   Example:
-   { type: 'image', src: 'media/eunse-01.jpg', alt: '환하게 웃는 은세', caption: '사랑스러운 미소' },
-   { type: 'video', src: 'media/eunse-02.mp4', poster: 'media/eunse-02.jpg', alt: '은세의 성장 영상' }
-   Local previews also use this file, so they work without a web server. */
-window.EUNSE_MEDIA = [];
+/* 사진·영상은 이 배열에 표시할 순서대로 등록합니다. */
+window.EUNSE_MEDIA = [
+  {
+    "type": "image",
+    "src": "eunse-01.jpeg",
+    "alt": "과일 소품과 함께 누워 있는 은세"
+  },
+  {
+    "type": "image",
+    "src": "eunse-02.jpeg",
+    "alt": "검정 베레모를 쓴 은세"
+  },
+  {
+    "type": "image",
+    "src": "eunse-03.jpeg",
+    "alt": "우주복을 입고 앉아 있는 은세"
+  }
+];
