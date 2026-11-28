@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:은세의 첫돌잔치
 BEGIN:VEVENT
 UID:eunse-first-birthday-20270109@ohshyn.github.io
-DTSTAMP:20261128T020004Z
+DTSTAMP:20261128T022634Z
 DTSTART:20270109T043000Z
 DTEND:20270109T070000Z
 SUMMARY:은세의 첫돌잔치
@@ -13,16 +13,17 @@ LOCATION:종로 북촌 유일한옥\, 서울 종로구 창덕궁길 29-24\,
   1층
 DESCRIPTION:은세의 첫 번째 생일에 초대합니다.\n\n2027년 1월
   9일(토) · 종로 북촌 유일한옥\n13:30 입장 및 행사 시작\n
- 14:00 은세 성장일기 시청\n16:00까지 퇴실\n\n서울 종로구 
- 창덕궁길 29-24\, 1층\n안국역 3번 출구에서 457m\n\n주차: 창
- 덕궁 원서공원 노상공영주차장 / 현대건설(계동사옥) 주
- 차장\n입차 전 모두의주차장 앱에서 할인권을 구입 후 
- 사용하시는 것을 추천드립니다.\n매장 앞 잠시 정차가 
- 가능하오니\, 짐을 먼저 내려주신 후 주차해 주세요.
+ 14:00~14:20 은세 성장일기 시청\n14:20~16:00 식사 및 티타임\n
+ 16:00까지 퇴실\n\n서울 종로구 창덕궁길 29-24\, 1층\n안국
+ 역 3번 출구에서 457m\n\n주차: 창덕궁 원서공원 노상공영
+ 주차장 / 현대건설(계동사옥) 주차장\n입차 전 모두의주
+ 차장 앱에서 할인권을 구입 후 사용하시는 것을 추천드
+ 립니다.\n매장 앞 잠시 정차가 가능하오니\, 짐을 먼저 
+ 내려주신 후 주차해 주세요.
 URL:https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%
  EA%B5%AC%20%EC%B0%BD%EB%8D%95%EA%B6%81%EA%B8%B8%2029-24
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 END:VCALENDAR
