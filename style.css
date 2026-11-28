@@ -24,3 +24,12 @@
 
 .mobile-break{display:none}@media(max-width:560px){.mobile-break{display:block}.welcome h2{font-size:36px}.invitation-letter{font-size:21px;line-height:1.7}}@media(max-width:350px){.welcome h2{font-size:32px}.invitation-letter{font-size:19px}}
 .schedule time .time-range-end{display:block;font-size:.73em;line-height:1.15;white-space:nowrap;margin-top:3px}
+
+/* Compact parking guide */
+.parking-summary{max-width:470px;margin:0 auto;padding:26px 24px 20px;text-align:left;border:1px dashed #bcb3a7;border-radius:5px 10px 7px 12px;background:#fffdf9}
+.parking-summary h3{font:32px/1.35 var(--hand);text-align:center;margin:0 0 23px;color:#637a6c}
+.parking-details{margin:0;font:16px/1.75 var(--body);word-break:keep-all;overflow-wrap:anywhere}
+.parking-details>div{display:grid;grid-template-columns:39px minmax(0,1fr);gap:13px;margin:0 0 16px}
+.parking-details>div:last-child{margin-bottom:0}.parking-details dt{font-weight:600;color:#866273}.parking-details dd{margin:0}.parking-details dd a{color:inherit;text-decoration-color:#b5cabc;text-underline-offset:4px}.parking-details strong{font-weight:600}.parking-detail-sub{font-size:14px;color:#766b70}.parking-map-hint{display:inline-block;margin-left:3px;color:#637a6c;font-size:14px;white-space:nowrap}
+.parking-summary .parking-app-note{margin:22px 0 0;padding-top:16px;border-top:1px dashed #dcced2;font-size:14px;line-height:1.8;text-align:center;color:#7d6572}.parking-app-note a{font-size:14px;color:inherit;text-underline-offset:4px}.parking-alternative{margin-top:30px}.parking-alternative h3{font-size:16px;color:#637a6c;margin:0 0 9px}.parking-alternative p{font-size:15px;line-height:1.9;margin:0}.parking-unload{margin-top:25px;font-size:14px;line-height:1.85}
+@media(max-width:480px){.parking-summary{padding:22px 16px 18px}.parking-summary h3{font-size:29px}.parking-details{font-size:15px}.parking-details>div{grid-template-columns:32px minmax(0,1fr);gap:10px;margin-bottom:15px}.parking-detail-sub{font-size:14px}.parking-map-hint{display:block;margin-left:0}.parking-alternative h3{font-size:16px}}
